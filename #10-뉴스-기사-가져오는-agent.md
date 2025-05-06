@@ -26,7 +26,7 @@ v1 flow
 | key | data type        | desc |
 |------------------------|---------------|------|
 | `title`                | `str`         | 사용자가 입력한 질문 또는 키워드 |
-| `url`         | `List[Dict]`  | 뉴스 API에서 받아온 원본 기사 목록 |
+| `url`         | `str`  | 뉴스 API에서 받아온 원본 기사 목록 |
 | `created_dt`             | `datetime`  | 중복 제거된 기사 목록 |
 
 
