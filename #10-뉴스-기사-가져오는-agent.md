@@ -4,7 +4,7 @@
 
 ## 요구사항
 - input : 사용자 질문
-- output : 뉴스 기사 제목, 링크, 기사작성일
+- output : 뉴스 기사 제목, 링크, 기사작성일, 기사 3줄 요약
 
 ## Logic Flow
 v1 flow
