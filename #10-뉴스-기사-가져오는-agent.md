@@ -25,9 +25,9 @@ v1 flow
 ### 1. `raw_article`, `article` 정의
 | key | data type        | desc |
 |------------------------|---------------|------|
-| `title`                | `str`         | 사용자가 입력한 질문 또는 키워드 |
-| `url`         | `str`  | 뉴스 API에서 받아온 원본 기사 목록 |
-| `published_at`             | `datetime`  | 중복 제거된 기사 목록 |
+| `title`                | `str`         | 뉴스 제목 |
+| `url`         | `str`  | 뉴스 URL |
+| `published_at`             | `datetime`  | 뉴스 발행일 |
 
 
 
